@@ -1,4 +1,4 @@
-## Hi there 👋 I'm Eduardo
+I'm Eduardo
 
 Python developer in Lima, Peru (UTC−5). I build crypto market data tools and AI agents for finance, designed so the numbers can be trusted.
 
