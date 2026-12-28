@@ -6,6 +6,8 @@ Python developer in Lima, Peru (UTC−5). I build crypto market data tools and A
 
 **[market-brief-agent](https://github.com/laloc64/market-brief-agent)**: an AI agent (Claude API) that writes a daily crypto funding brief and checks every figure against the source data before publishing. Read-only by design, delivered to Telegram, Slack or email.
 
+- **[invoice-proof](https://github.com/laloc64/invoice-proof)**: AI invoice extractor that highlights where every value came from on the PDF and checks that the math adds up. [Live demo](https://invoice-proof.streamlit.app)
+
 **[funding-scanner](https://github.com/laloc64/funding-scanner)**: reads funding rates and open interest from Binance, Bybit, OKX and Hyperliquid, puts them on the same annual basis and ranks opportunities after fees. Tamper-evident SQLite history and offline tests.
 
 ## How I work
